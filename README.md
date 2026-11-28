@@ -12,8 +12,8 @@ Either edit the python script for the blockhash and spin-in or provide it on the
 provided the information given.
 
 ```shell
-python verify_spin.py
-python verify_spin.py --expect 17
-python verify_spin.py --json
-python verify_spin.py --block-hash <hash> --spin-id <spin_id> --modulus 38
+python roulette-verify.py
+python roulette-verify.py --expect 17
+python roulette-verify.py --json
+python roulette-verify.py --block-hash <hash> --spin-id <spin_id> --modulus 38
 ```
